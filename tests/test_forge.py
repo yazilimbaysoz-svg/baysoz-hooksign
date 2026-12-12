@@ -1,3 +1,5 @@
+"""Tests for baysoz-hooksign forge — Baysöz Labs <baysozlabs@proton.me>."""
+
 import pytest
 
 from baysoz_hooksign.forge import forge

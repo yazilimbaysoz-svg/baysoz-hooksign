@@ -1,3 +1,5 @@
+"""Tests for baysoz-hooksign crypto — Baysöz Labs <baysozlabs@proton.me>."""
+
 from baysoz_hooksign.crypto import constant_time_equal, hmac_b64, hmac_hex, is_hex, normalize_hex, sha256_hex
 
 

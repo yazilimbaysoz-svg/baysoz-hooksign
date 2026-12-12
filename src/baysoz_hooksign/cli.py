@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# Built by Baysöz Labs <baysozlabs@proton.me>
+
 import argparse
 import json
 import sys

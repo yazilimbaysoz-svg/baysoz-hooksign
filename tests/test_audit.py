@@ -1,3 +1,5 @@
+"""Tests for baysoz-hooksign audit — Baysöz Labs <baysozlabs@proton.me>."""
+
 from baysoz_hooksign.audit import audit_case
 from baysoz_hooksign.models import Case, Severity
 

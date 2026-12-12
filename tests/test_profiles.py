@@ -1,3 +1,5 @@
+"""Tests for baysoz-hooksign profiles — Baysöz Labs <baysozlabs@proton.me>."""
+
 from baysoz_hooksign.crypto import hmac_hex
 from baysoz_hooksign.profiles import verify
 
