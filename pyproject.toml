@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "baysoz-hooksign"
+version = "0.1.0"
+description = "Offline webhook signature verification, forgery, and adversarial replay oracle for red teams — by Baysöz Labs."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.13"
+authors = [
+  { name = "Baysöz Labs", email = "baysozlabs@proton.me" }
+]
+keywords = ["webhook", "security", "hmac", "red-team", "appsec", "signature", "replay"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+hooksign = "baysoz_hooksign.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yazilimbaysoz-svg/baysoz-hooksign"
+Repository = "https://github.com/yazilimbaysoz-svg/baysoz-hooksign"
+Issues = "https://github.com/yazilimbaysoz-svg/baysoz-hooksign/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/baysoz_hooksign"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "S", "B"]
+ignore = ["S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]
